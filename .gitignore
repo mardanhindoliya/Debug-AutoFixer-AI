@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+autofixer-env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Generated indexes and metadata
+data/*.index
+data/*.pkl
+
+# Generated patch artifacts
+*.bak
+fix_log.txt
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
